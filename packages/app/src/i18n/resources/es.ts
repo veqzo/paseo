@@ -3220,6 +3220,16 @@ export const es: TranslationResources = {
       },
       workspaces: {
         unavailable: "Connect to this host to manage workspaces",
+        defaultProjectLocation: {
+          title: "Ubicación predeterminada de proyectos",
+          hint: "Carpeta principal preseleccionada al clonar o crear un proyecto",
+          clear: "Borrar",
+        },
+        worktreesRoot: {
+          title: "Raíz de worktrees",
+          hint: "Carpeta base para nuevos worktrees. Se aplica tras reiniciar el daemon. En uso: {{path}}",
+          clear: "Borrar",
+        },
       },
       terminalProfiles: {
         unavailable: "Connect to this host to manage terminal profiles",
